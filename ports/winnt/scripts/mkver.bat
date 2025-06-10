@@ -21,6 +21,8 @@ see notes/remarks directly below this header:
 #
 # Changes:
 #
+# 06/10/2025	Lukas Grützmacher
+#				- Add support for build from git repository
 # 06/03/2024	Dave Hart
 #				- Fix race condition with vs2015 project
 #				  files due to initial invocations not 
